@@ -5,7 +5,7 @@ output_width = 20;
 output_height = 65;
 
 // Width of the Laptop
-surface_width = 21;
+surface_width = 19; // 21 for Sarah's Surface case, 19 for Dionne's
 
 // Internal dimensions
 base_height = 3;
