@@ -13,11 +13,6 @@ wall_width = 3;
 buttress_length = 30;
 buttress_height = 30;
 
-// Screen dimensions
-border_radius = 3;
-side_margin = 20;
-bottom_margin = 10;
-
 // How far apart are the sides?
 gap = 10;
 
