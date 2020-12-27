@@ -1,13 +1,13 @@
 
 base_depth = 330;
 base_width = 60;
-base_thickness = 3;
+base_thickness = 2;
 
 slot_height = 30;
-slot_wall = 5;
+slot_wall = 4;
 slot_inner_width = 5.1;
 
-strengther_radius = 15;
+strengther_radius = 10;
 
 //translate([ -100, 0, 0 ]) {
   support();
@@ -24,8 +24,7 @@ module support() {
     }
 
     translate([ -slot_inner_width / 2, slot_wall, slot_wall ]) {
-      //slot_depth = base_depth - (slot_wall * 2);
-      slot_depth = base_depth - (slot_wall * 2) + 10;
+      slot_depth = base_depth - (slot_wall * 2);
       cube([ slot_inner_width, slot_depth, slot_height - slot_wall + 1 ]);
     }
 
@@ -33,6 +32,11 @@ module support() {
 
     mirror([ 1, 0, 0 ]) {
       cutout();
+    }
+
+    // Hack to enable test print 2
+    translate([ -(base_width + 10) / 2, 40, -1 ]) {
+      cube([ base_width + 10, base_depth, slot_height + base_thickness + 1 ]);
     }
   }
 }
