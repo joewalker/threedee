@@ -1,0 +1,9 @@
+Generated code can use "CURA" or "Repetier host" software (offline print recommend using "CURA" to generate code printing, for connecting computer printing can use "Repetier host" software):
+
+The following is software introduction:
+
+1. "CURA" Software: No driver, machine comes with LCD Screen, it can be easily printed offline via TF card. Use CURA software to slice and generator "Gcode" code, save to TF card and inserted into the PCB, after power-on restart, just choose the saved GCODE file on the LCD screen, printing can be finished. This method is simple and easy to operate. Advised to use the offline print mode.
+
+2. "Repetier host" Software: need to install drivers need to use computer to control machine, you need to install "Repetier Host" software and drivers. Software parameter settings are more complicated. The connection sometimes could be off during printing. OCD for computer can use the online print.
+
+3. In the XP system, if you encounter flashback when opening "Repetier host" software£¬you need to install XP widget
