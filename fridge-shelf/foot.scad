@@ -1,15 +1,5 @@
 
-base_depth = 330;
-base_width = 60;
-base_thickness = 2.5;
-
-slot_height = 30;
-slot_wall = 4;
-slot_inner_width = 5.1;
-
-strengther_radius = 10;
-end_depth = 40;
-centre_slot_height = 5;
+include <variables.scad>;
 
 support();
 
@@ -20,8 +10,8 @@ module support() {
     }
 
     translate([ -slot_inner_width / 2, slot_wall, slot_wall ]) {
-      slot_depth = base_depth - (slot_wall * 2);
-      cube([ slot_inner_width, slot_depth, slot_height - slot_wall + 1 ]);
+      slot_actual_height = slot_height - slot_wall + 1;
+      cube([ slot_inner_width, support_slot_depth, slot_actual_height ]);
     }
 
     side_cutout();
