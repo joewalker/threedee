@@ -1,13 +1,13 @@
 
 base_depth = 330;
-base_width = 60;
-base_thickness = 2.5;
+base_width = 50;
+base_thickness = 2;
 
 slot_height = 30;
-slot_wall = 4;
+slot_wall = 3;
 slot_inner_width = 5.1;
 
-strengther_radius = 10;
+strengther_radius = 8;
 end_depth = 40;
 centre_slot_height = 5;
 
