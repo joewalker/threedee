@@ -7,6 +7,9 @@ plate_depth = 1;
 // Should be 20
 hole_depth = 5;
 
+translate_x = -97.3;
+translate_y = -122.5;
+
 module main() {
   difference() {
     body();
@@ -17,12 +20,21 @@ module main() {
       }
     }
   }
+
+  // The section that sinks down into the hole
+  *translate([ translate_x, translate_y, -hole_depth / 2 ]) {
+    #linear_extrude(height = hole_depth, center = true) {
+      scale([ 1.05, 1.05, 1.05 ]) {
+        import("centre.svg");
+      }
+    }
+  }
 }
 
 module body() {
   // The section that sinks down into the hole
   color("Olive") {
-    translate([ -87, -118, -hole_depth / 2 ]) {
+    translate([ translate_x, translate_y, -hole_depth / 2 ]) {
       linear_extrude(height = hole_depth, center = true) {
         scale([ 1.05, 1.05, 1.05 ]) {
           import("outline.svg");
@@ -30,6 +42,7 @@ module body() {
       }
     }
   }
+
 
   // The plate that rests on the top
   color("Peru") {
