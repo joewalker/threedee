@@ -1,11 +1,14 @@
 
 main();
 
+$fa = 1;
+$fs = 0.4;
+
 // Should be 3
-plate_depth = 1;
+plate_depth = 2;
 
 // Should be 20
-hole_depth = 5;
+hole_depth = 20;
 
 translate_x = -97.3;
 translate_y = -122.5;
